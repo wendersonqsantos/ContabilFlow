@@ -1,0 +1,11 @@
+@ContabilFlow.API_HostAddress = http://localhost:5236
+
+GET {{ContabilFlow.API_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{ContabilFlow.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
