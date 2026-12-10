@@ -2,7 +2,7 @@
 using System;
 using ContabilFlow.API.Models;
 
-namespace ContabilFlow.API.Testes
+namespace ContabilFlow.API.Tests
 {
     public class TesteCliente
     {
